@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f5f4f0" />
+    <meta
+      name="description"
+      content="Try Strata One in a 3D home office. Adjust the desk, explore its dual motors and try sitting, standing or walking while you work."
+    />
+    <title>Strata One — Electric standing desk</title>
+    <link rel="icon" href="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2036'%3e%3cpath%20fill='%23e95221'%20d='M0%2012%2019.8%201%2040%209.5%2020.2%2020.7zM0%2019.5l5.9-3.3%2014.3%206.2%2013.8-7.8%206%202.6-19.8%2011.2zM0%2027l5.9-3.3%2014.3%206.2L34%2022l6%202.6L20.2%2036z'/%3e%3c/svg%3e" />
+    <script type="module" crossorigin src="/assets/index-BnlXa2Gu.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/images-DtcUxAvy.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-s-u9H2AB.css">
+  </head>
+  <body>
+    <div id="scroll-stops" aria-hidden="true"></div>
+    <div class="studio">
+      <div class="sunlight"></div>
+      <div class="office" aria-hidden="true"></div>
+      <header>
+        <button class="brand" data-go="0" aria-label="Strata home">
+          <svg viewBox="0 0 40 36" width="41" height="36" aria-hidden="true" fill="currentColor">
+            <path
+              d="M0 12 19.8 1 40 9.5 20.2 20.7zM0 19.5l5.9-3.3 14.3 6.2 13.8-7.8 6 2.6-19.8 11.2zM0 27l5.9-3.3 14.3 6.2L34 22l6 2.6L20.2 36z"
+            /></svg
+          >Strata
+        </button>
+        <nav aria-label="Desk sections">
+          <button data-go="0" aria-current="page">Overview</button>
+          <button data-go="1">How it works</button>
+          <button data-go="5">Benefits</button>
+          <button data-go="7">Specs</button>
+        </nav>
+        <div class="buy">
+          <span id="price">$349</span>
+          <button class="pill" data-buy>
+            Buy now<svg viewBox="0 0 24 24" class="arrow" aria-hidden="true">
+              <path d="M5 19 19 5M5 5h14v14" />
+            </svg>
+          </button>
+          <button id="menu" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+        </div>
+      </header>
+      <main>
+        <div
+          id="viewer"
+          tabindex="0"
+          role="group"
+          aria-label="3D Strata One desk. Drag or use the left and right arrows to rotate."
+        >
+          <img id="poster" fetchpriority="high" alt="Strata One standing desk" />
+          <canvas aria-hidden="true"></canvas>
+          <div class="callout" aria-hidden="true"><span></span></div>
+        </div>
+        <div id="copy">
+          <section class="panel intro">
+            <p class="kicker">Standing desk demo</p>
+            <h1>Strata One</h1>
+            <p class="description">
+              A dual-motor desk that moves with you, from 70 to 114 cm at the touch of a button.
+            </p>
+            <div class="finishes" role="group" aria-label="Desktop finish"></div>
+            <button id="demo" class="pill">
+              <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+                <path d="M4 2.4C4 1.5 5 1 5.8 1.5L16 8c.8.5.8 1.5 0 2L5.8 16.5c-.8.5-1.8 0-1.8-.9z" />
+              </svg>
+              <span>Play demo</span>
+            </button>
+            <button id="learn" data-go="5">
+              Explore benefits
+              <svg viewBox="0 0 24 24" class="arrow" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </section>
+          <section class="panel story" hidden aria-live="polite">
+            <p class="kicker"></p>
+            <h2></h2>
+            <p class="description"></p>
+            <p class="accessory" hidden>Walking pad not included with the desk.</p>
+            <div class="stepper">
+              <button class="round" data-step="-1" aria-label="Previous view">
+                <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 12H5m7 7-7-7 7-7" />
+                </svg>
+              </button>
+              <button class="round" data-step="1" aria-label="Next view">
+                <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </button>
+              <button id="research" aria-haspopup="dialog" hidden>What the research says</button>
+            </div>
+          </section>
+          <section class="panel specs" hidden>
+            <p class="kicker">Strata One</p>
+            <h2>Specifications</h2>
+            <dl>
+              <div>
+                <dt>Desktop</dt>
+                <dd id="dimensions">120 × 60 cm</dd>
+              </div>
+              <div>
+                <dt>Height range</dt>
+                <dd>70 – 114 cm</dd>
+              </div>
+              <div>
+                <dt>Lift system</dt>
+                <dd>Dual motor</dd>
+              </div>
+              <div>
+                <dt>Frame</dt>
+                <dd>Two-stage steel</dd>
+              </div>
+              <div>
+                <dt>Load capacity</dt>
+                <dd>70 kg</dd>
+              </div>
+            </dl>
+            <div class="spec-actions">
+              <button class="pill" data-buy>
+                Configure<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </button>
+              <button id="source" aria-haspopup="dialog">Supplier reference</button>
+            </div>
+          </section>
+        </div>
+        <div id="scene-actions">
+          <button id="mobile-benefits" data-go="5">
+            Benefits
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <button id="drawer" aria-expanded="true" aria-label="Close drawer" hidden>
+            <svg viewBox="0 0 24 24" class="arrow" aria-hidden="true">
+              <path d="M3 10h18v10H3zM3 10l3-6h12l3 6M10 14h4" />
+            </svg>
+            <span>Close drawer</span>
+          </button>
+          <button id="room" aria-label="Studio view">
+            <svg viewBox="0 0 24 24" class="arrow" aria-hidden="true">
+              <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10" />
+            </svg>
+            <span>Studio view</span>
+          </button>
+        </div>
+        <div id="treadmill" role="group" aria-label="Walking pad demo" hidden>
+          <button id="run" class="pill"><span>Start pad</span></button>
+          <button class="pace" data-pace="-1" aria-label="Reduce walking speed">−</button>
+          <span class="pace-value"><output id="speed">2.0</output> km/h</span>
+          <button class="pace" data-pace="1" aria-label="Increase walking speed">+</button>
+          <span class="distance"><span id="metres">0</span> m</span>
+        </div>
+        <div id="controller" role="group" aria-label="Desk height">
+          <button id="sit" aria-pressed="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10" cy="4" r="2" />
+              <path d="M9 8v5h7v7h3M4 8v9h9M7 17v4m4-11h5" /></svg
+            >Sit
+          </button>
+          <button id="stand" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="3.6" r="2" />
+              <path d="M7 14V9q0-1.5 1.5-1.5h7Q17 7.5 17 9v5m-7-3v10m4-10v10" /></svg
+            >Stand
+          </button>
+          <div class="readout"><output id="height">74</output>cm</div>
+          <div class="arrows">
+            <button data-height="1" aria-label="Raise desk">
+              <svg viewBox="0 0 18 10" aria-hidden="true"><path d="m3 8 6-6 6 6" /></svg>
+            </button>
+            <button data-height="-1" aria-label="Lower desk">
+              <svg viewBox="0 0 18 10" aria-hidden="true"><path d="m3 2 6 6 6-6" /></svg>
+            </button>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <button id="explore">
+          <span class="round"
+            ><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+          ></span>
+          <span>Scroll to explore</span>
+        </button>
+        <div id="progress" role="group" aria-label="Product views"></div>
+        <div id="orbit">
+          <svg viewBox="0 0 32 24" width="32" height="24" aria-hidden="true">
+            <path
+              d="M14 5C6 5.4 1.8 8 1.8 11S6 16.4 14 17m5 0c7.6-.7 11-3 11-6s-4-5.5-11-6M10 13l4.5 4-5 3.7M21.8 1.5 18 5l4 3.2"
+            />
+          </svg>
+          <span>Drag to rotate</span>
+        </div>
+        <button id="reset" hidden>
+          <svg viewBox="0 0 24 24" class="arrow" aria-hidden="true">
+            <path d="M3 11a9 9 0 1 1 2 7M3 5v6h6" /></svg
+          >Reset view
+        </button>
+      </footer>
+    </div>
+    <dialog id="evidence" aria-labelledby="research-title">
+      <article>
+        <form method="dialog">
+          <button class="round" aria-label="Close research" autofocus>×</button>
+        </form>
+        <p class="kicker">Working in motion</p>
+        <h2 id="research-title">What changes when you move?</h2>
+        <h3>Less time sitting</h3>
+        <p>
+          In ten short-term studies, people using sit-stand desks spent about 100 fewer minutes seated
+          per workday on average. The evidence was low quality, so individual results may vary.
+          <a
+            href="https://www.cochrane.org/evidence/CD010912_workplace-interventions-methods-reducing-time-spent-sitting-work"
+            target="_blank"
+            rel="noreferrer"
+            >Read the Cochrane review ↗</a
+          >
+        </p>
+        <h3>A change of position</h3>
+        <p>
+          Standing still for long periods can also cause discomfort. Try standing for a call, sitting to
+          write and taking a short walk between tasks.
+          <a
+            href="https://www.cdc.gov/niosh/bulletin/2014/standing.html"
+            target="_blank"
+            rel="noreferrer"
+            >See NIOSH guidance ↗</a
+          >
+        </p>
+        <h3>Light activity during the workday</h3>
+        <p>
+          In lab studies, walking at a treadmill desk used more energy than sitting. Longer-term health
+          effects are less clear.
+          <a href="https://pubmed.ncbi.nlm.nih.gov/34774020/" target="_blank" rel="noreferrer"
+            >Read the treadmill desk review ↗</a
+          >
+        </p>
+      </article>
+    </dialog>
+    <dialog id="supplier" aria-labelledby="supplier-name">
+      <article>
+        <form method="dialog">
+          <button class="round" aria-label="Close supplier details" autofocus>×</button>
+        </form>
+        <img alt="Illustration of the Strata One concept" />
+        <section>
+          <p class="kicker">Supplier reference</p>
+          <h2 id="supplier-name">D06-3</h2>
+          <strong>Wuxi Shengjishi Technology Co., Ltd.</strong>
+          <p>
+            The supplier lists a 120 × 60 cm top, a dual-motor lift from 70 to 114 cm and a 70 kg load
+            limit.
+          </p>
+          <p>
+            The Strata One model is an illustration. Its keypad, finish combinations, optional sizes and
+            retail prices are for this demo.
+          </p>
+          <p>
+            The product page starts at two desks. The English catalog shows one. Confirm the minimum,
+            included parts and shipping with the supplier.
+          </p>
+          <a
+            href="https://germany.alibaba.com/product-detail/Premium-Height-Adjustable-Electric-Lift-Desk_1601742025194.html"
+            target="_blank"
+            rel="noreferrer"
+            >View listing on Alibaba ↗</a
+          >
+        </section>
+      </article>
+    </dialog>
+  <script type="text/plain" id="third-party-licenses">The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) DMSans-Italic[opsz,wght].ttf: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script></body>
+</html>
